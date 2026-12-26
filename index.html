@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To My Girl, Kinu — Chapter 20</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="birthday-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicToggle" class="music-toggle">
+    ♫ Music: OFF
+  </button>
+
+  <div class="progress" id="progress"></div>
+
+  <!-- PAGE 1: OPENING -->
+  <section class="page active" id="p1">
+    <div class="container">
+
+      <div class="eyebrow">A little something for you</div>
+
+      <h1>Before you<br>open this...</h1>
+
+      <p>
+        There's something I've been wanting to tell you
+        <br>
+        But I don't think I should say it just yet
+      </p>
+
+      <div class="envelope" id="envelope"></div>
+
+      <div class="envelope-hint" id="hint">
+        A LETTER IS WAITING FOR YOU
+      </div>
+
+      <button id="openBtn" disabled>
+        Open your letter →
+      </button>
+
+      <footer>MADE WITH LOVE · 2026</footer>
+
+    </div>
+  </section>
+
+  <!-- PAGE 2: INTRO -->
+  <section class="page" id="p2">
+    <div class="container">
+
+      <div class="eyebrow">First things first</div>
+
+      <h1>Happy birthday,<br>you</h1>
+
+      <p>
+        Hari ini tentang seseorang yang punya
+        tempat tersendiri dalam cerita binu
+      </p>
+
+      <div class="line"></div>
+
+      <p>
+        Sebelum sampai ke bagian utama,
+        Binu mau tanya satu hal dulu...
+      </p>
+
+      <h2>How are you feeling today?</h2>
+
+      <p>
+        Semoga hari ini Kinu dikelilingi hal-hal baik,
+        orang-orang yang menyayanginya,
+        dan banyak alasan untuk tersenyum
+      </p>
+
+      <button onclick="next(3)">
+        Let's take a little walk →
+      </button>
+
+    </div>
+  </section>
+
+  <!-- PAGE 3: KINU -->
+  <section class="page" id="p3">
+    <div class="container">
+
+      <div class="eyebrow">A person worth celebrating</div>
+
+      <h1>It's your 20's age day.</h1>
+
+      <img src="foto-kinu.jpg"
+           class="photo"
+           alt="Foto Kinu">
+
+      <div class="caption">The birthday my girl ♡</div>
+
+      <p>
+        Hari ini Binu ingin merayakan bukan hanya
+        bertambahnya usia Kinu yang ke 20, tetapi juga semua
+        hal baik yang sudah Kinu lewati dan
+        semua hal indah yang masih menunggu di depan
+      </p>
+
+      <button onclick="next(4)">
+        A little further →
+      </button>
+
+    </div>
+  </section>
+
+  <!-- PAGE 4: MEMORIES -->
+  <section class="page" id="p4">
+    <div class="container">
+
+      <div class="eyebrow">Little pieces of us</div>
+
+      <h1>Some moments,<br>some memories</h1>
+
+      <p>
+        Mungkin nggak banyak yang bisa kita simpan
+        dalam bentuk foto. Tapi beberapa momen kecil
+        ini tetap punya tempat tersendiri di memorii binuu
+      </p>
+
+      <div class="gallery">
+
+        <img src="foto-bersama-1.jpg"
+             alt="Foto bersama">
+
+        <img src="foto-bersama-2.jpg"
+             alt="Foto bersama">
+
+        <img src="video-call.jpg"
+             class="wide"
+             alt="Cuplikan video call">
+
+      </div>
+
+      <p class="caption">
+        Not everything needs to be captured
+        to be remembered
+      </p>
+
+      <button onclick="next(5)">
+        One more memory →
+      </button>
+
+    </div>
+  </section>
+
+  <!-- PAGE 5: BEACH VIDEO -->
+  <section class="page" id="p5">
+    <div class="container">
+
+      <div class="eyebrow">One of my favorite moments</div>
+
+      <h1>A moment<br>by the sea.</h1>
+
+      <div class="video-frame">
+
+        <video controls playsinline preload="metadata"
+               poster="poster-pantai.jpg">
+
+          <source src="video-pantai.mp4"
+                  type="video/mp4">
+
+          Browser kamu tidak mendukung video
+
+        </video>
+
+      </div>
+
+      <div class="caption">
+        A little moment I'd like to keep
+      </div>
+
+      <p>
+        Sederhana, mungkin. Tapi menurut binu momen ini
+        tuh sangat terasa spesial bukan karena seberapa
+        besar kejadiannya, melainkan karena
+        siapa yang ada di dalamnya xixixix
+      </p>
+
+      <button onclick="next(6)">
+        And now, my wishes for you →
+      </button>
+
+    </div>
+  </section>
+
+  <!-- PAGE 6: BIRTHDAY LETTER -->
+  <section class="page" id="p6">
+    <div class="container">
+
+      <div class="eyebrow">A letter from Binu</div>
+
+      <h1>For my Kinu</h1>
+
+      <div class="letter">
+
+        <p>Dear Kinu,</p>
+
+        <p>
+          Selamat ulang tahun kinuu binuuu.
+          Semoga di usia 20 tahun yang baru ini, kinu
+          selalu diberikan kesehatan, ketenangan,
+          dan keberanian untuk menjalani setiap
+          hal yang sedang maupun akan kinu hadapi
+        </p>
+
+        <p>
+          Binu berharap kinu tidak pernah kehilangan
+          hal hal baik dalam diri kinu. Tetap jadi
+          seseorang yang punya banyak mimpi,
+          tetap bersemangat mengejar apa yang
+          diinginkan, dan jangan terlalu keras
+          pada diri sendiri ketika sesuatu
+          tidak berjalan sesuai rencana yaa
+        </p>
+
+        <p>
+          Terima kasih yaa kinuu binuu udah menjadi bagian
+          dari cerita binuu. Terima kasih untuk
+          setiap obrolan, tawa, cerita random,
+          dan momen momen sederhana yang
+          mungkin terlihat biasa, tetapi
+          punya arti tersendiri di hati binuu
+        </p>
+
+        <p>
+          Binu mungkin belum bisa selalu hadir
+          secara langsung di setiap hari Kinu.
+          Namun, binuu sangatt berharap jarakk dan kesibukan kita
+          tidak mengurangi niat kita untuk
+          saling mengenal, memahami, dan
+          mendukung satu sama lain
+        </p>
+
+        <p>
+          Semoga tahun ini membawa lebih banyak
+          kesempatan baik, pengalaman baru,
+          dan kebahagiaan yang benar benar
+          kinuu pantas dapatkan yaa
+        </p>
+
+        <p>
+          Enjoy your special day
+          Don't forget to be happy today
+        </p>
+
+        <div class="signature">
+          With love,<br>
+          Binu ♡
+        </div>
+
+      </div>
+
+      <button onclick="next(7)">
+        One last thing...
+      </button>
+
+    </div>
+  </section>
+
+  <!-- PAGE 7: ENDING -->
+  <section class="page" id="p7">
+    <div class="container">
+
+      <div class="eyebrow">Until our next memory</div>
+
+      <h1>Here's to you,<br>Kinu</h1>
+
+      <div class="ending-heart">♡</div>
+
+      <p>
+        Semoga suatu hari nanti kita punya
+        lebih banyak foto, lebih banyak cerita,
+        dan lebih banyak tempat untuk dikenang yaa kinuu binuu
+      </p>
+
+      <p>
+        For now, I hope this little surprise
+        makes your day a little more special
+      </p>
+
+      <div class="line"></div>
+
+      <h2>Happy birthday, Kinu</h2>
+
+      <p>Always wishing you the best</p>
+
+      <footer>END OF THIS LITTLE LETTER · FROM BINU</footer>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+<!-- PHOTO LIGHTBOX -->
+<div id="photoLightbox" class="lightbox">
+  <button class="lightbox-close" onclick="closePhoto()">×</button>
+  <img id="lightboxImage" src="" alt="Foto kenangan">
+</div>
+<div id="photoLightbox">
+  <button class="lightbox-close" type="button">×</button>
+  <img id="lightboxImage" src="" alt="Foto diperbesar">
+</div>
+<!-- FIREWORKS -->
+<canvas id="fireworksCanvas"></canvas>
+</body>
+</html>
